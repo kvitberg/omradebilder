@@ -1,4 +1,4 @@
 :HL["/omradebilder/_next/static/chunks/12_h8_gtr4b4-.css","style"]
 :HL["/omradebilder/_next/static/media/75affa71d1e2f6a7-s.p.17-aodiw50953.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/omradebilder/_next/static/chunks/0n8kzvw2z_6as.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"1-aOzNR5j54Egzkl6XhhQ"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"tZoHi8vaAEay6vJOlnNrT"}
