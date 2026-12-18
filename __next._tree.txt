@@ -1,4 +1,4 @@
-:HL["/omradebilder/_next/static/chunks/1dlr2zxwho7el.css","style"]
+:HL["/omradebilder/_next/static/chunks/3eamo7r6fobgl.css","style"]
 :HL["/omradebilder/_next/static/media/75affa71d1e2f6a7-s.p.17-aodiw50953.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/omradebilder/_next/static/chunks/0n8kzvw2z_6as.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"LumPcmKsRkClNLyngFL2w"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"nbDDZkqlJRXJr9p5969Mj"}
