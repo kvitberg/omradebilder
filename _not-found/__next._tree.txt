@@ -1,2 +1,2 @@
-:HL["/omradebilder/_next/static/chunks/0_nwp95ctskau.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"YZRy1r4gYynSOu0WBsH8i"}
+:HL["/omradebilder/_next/static/chunks/208i7ajrcwx7m.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"blAhCQDi71-9LcBpLsRNN"}
